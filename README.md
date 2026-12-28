@@ -4,11 +4,11 @@ This is a TypeScript fork, original is [mzp/trello.md](https://github.com/mzp/tr
 
 From trello board like this:
 
-![](https://raw.githubusercontent.com/mallowlabs/trello.md-ts/master/images/trello.png)
+![](images/trello.png)
 
 To markdown text like this:
 
-![](https://raw.githubusercontent.com/mallowlabs/trello.md-ts/master/images/markdown.png)
+![](images/markdown.png)
 
 ## :wrench: Build
 
